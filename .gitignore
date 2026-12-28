@@ -1,0 +1,49 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Log files
+*.log
+*.tmp
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Local media files
+/file.wav
+/result1.png
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/
